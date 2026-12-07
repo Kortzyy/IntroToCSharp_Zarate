@@ -1,0 +1,27 @@
+# Build output
+bin/
+obj/
+publish/
+
+# Visual Studio, Rider and VS Code user files
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.rsuser
+*.userprefs
+
+# Test results and coverage
+TestResults/
+*.coverage
+coverage*.json
+coverage*.xml
+
+# NuGet
+*.nupkg
+packages/
+
+# Operating system files
+.DS_Store
+Thumbs.db
